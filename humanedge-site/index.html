@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Humanedge Essentials — Your biology. Measured.</title>
+<meta name="description" content="Humanedge Essentials: a 6 or 12 month precision longevity programme with blood and DNA diagnostics, doctor consultations and health coaching.">
+<meta name="theme-color" content="#050607">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Humanedge Essentials — Your biology. Measured.">
+<meta property="og:description" content="Your foundation for precision longevity.">
+<meta property="og:url" content="https://humanedge.co/essentials">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23050607'/%3E%3Cpath d='M8 7v18M24 7v18M8 16h16' stroke='%233d8bff' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/Syne-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=41">
+</head>
+<body>
+
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-in">
+    <span class="mono">INITIALISING BIOLOGICAL SCAN</span>
+    <b id="loadNum">000</b>
+    <i class="loader-bar"><u id="loadBar"></u></i>
+  </div>
+</div>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="logo" href="#hero" data-go aria-label="Humanedge home"><img class="logo-img" src="img/humanedge-logo.png" alt="Humanedge" width="166" height="48"></a>
+  <nav class="nav-links" id="navLinks" aria-label="Primary">
+    <a href="#system" data-go>System</a>
+    <a href="#dimensions" data-go>Dimensions</a>
+    <a href="#science" data-go>Science</a>
+    <a href="#assessment" data-go>Assessment</a>
+    <a href="#approach" data-go>Approach</a>
+  </nav>
+  <a class="btn btn-sm" href="#cta" data-go><span>Begin</span><i>→</i></a>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i></button>
+</header>
+
+<aside class="rail" id="rail" aria-label="Section progress"></aside>
+
+<main>
+
+<!-- 01 HERO -->
+<section class="hero" id="hero" data-title="Origin">
+  <div class="hud hud-tl mono"><span class="dot"></span> HUMANEDGE ESSENTIALS<br><em>POWERED BY PROJECT SEROTONIN</em></div>
+
+  <div class="tag tag-1 mono"><i></i><b>01 · BASELINE</b>Blood + DNA tests</div>
+  <div class="tag tag-2 mono"><i></i><b>02 · CLINICAL PLAN</b>Doctor-led</div>
+  <div class="tag tag-3 mono"><i></i><b>03 · EXECUTION</b>Coach-supported</div>
+  <div class="tag tag-4 mono"><i></i><b>04 · RISK REDUCTION</b>Advanced protocol</div>
+
+  <h1 class="hero-h" aria-label="Your biology. Measured.">
+    <span class="line l1" data-split>Your biology.</span>
+    <span class="line l2" data-split>Measured.</span>
+  </h1>
+
+  <div class="hero-foot">
+    <div class="hero-copy">
+      <p class="lead rv">Understood. Improved. Humanedge Essentials is doctor-led, data-driven preventive care&nbsp;— your foundation for precision longevity.</p>
+      <div class="cta-row rv">
+        <a class="btn" href="#pricing" data-go>Reserve your spot <i>→</i></a>
+        <a class="btn btn-ghost" href="#assessment" data-go>View programme <i>→</i></a>
+      </div>
+    </div>
+    <div class="scan-read mono"><span>SCAN PLANE</span><b id="scanRead">+0.00</b><em>↓ SCROLL</em></div>
+  </div>
+</section>
+
+<div class="trust" aria-label="Humanedge in numbers">
+  <div class="trust-in">
+    <div class="rv"><b>10,000+</b><span class="mono">Lives impacted</span></div>
+    <div class="rv" style="--d:80ms"><b>85%+</b><span class="mono">Members see lower biological age</span></div>
+    <div class="rv" style="--d:160ms"><b>42,743</b><span class="mono">Clinical studies stratified</span></div>
+    <div class="rv" style="--d:240ms"><b>6 or 12</b><span class="mono">Month doctor-led programmes</span></div>
+  </div>
+</div>
+
+<!-- 02 SYSTEM (pinned) -->
+<section class="pinsec" id="system" data-pin data-title="System">
+  <div class="pin">
+    <div class="sys-copy">
+      <p class="eyebrow mono">02 / THE BODY AS A SYSTEM</p>
+      <h2 class="h2" data-split>Not a workout.<br>A system.</h2>
+      <p class="body rv">Energy, sleep, focus, mood, metabolism&nbsp;— not separate problems, but one interconnected biological system. Humanedge measures it as one, so the years ahead feel fully lived.</p>
+      <div class="panel" id="panel" aria-live="polite">
+        <div class="panel-top mono"><span id="pNum">01</span><span>/ 07</span><i class="panel-bar"><u id="pBar"></u></i></div>
+        <h3 id="pTitle">Blood biomarkers</h3>
+        <p id="pText"></p>
+      </div>
+      <p class="hint mono">Scroll to move through the system · or select a node</p>
+    </div>
+    <div class="nodes" id="nodes"></div>
+  </div>
+</section>
+
+<!-- 03 DIMENSIONS -->
+<section class="sec" id="dimensions" data-title="Dimensions">
+  <div class="wrap">
+    <p class="eyebrow mono">03 / UNDERSTANDING PERFORMANCE</p>
+    <h2 class="h1" data-split>Six dimensions<br>of your biology.</h2>
+    <p class="body rv narrow">Ageing is inevitable. Decline is optional. Humanedge helps you stay strong, sharp and independent — by reading, and then improving, the layers underneath how you feel.</p>
+
+    <div class="grid6">
+      <article class="card rv"><span class="num">01</span>
+        <svg viewBox="0 0 120 40" class="viz"><g stroke="currentColor" stroke-width="2"><path d="M6 36V16M30 36V8M54 36V22M78 36V12M102 36V26"/></g></svg>
+        <h3>Biomarkers</h3><p>Vitamin D, B12, Magnesium, HbA1c, ApoB. Blood diagnostics establish your baseline — then follow-up tests show what moved.</p></article>
+      <article class="card rv"><span class="num">02</span>
+        <svg viewBox="0 0 120 40" class="viz"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4c30 0 30 32 56 32S90 4 116 4"/><path d="M4 36c30 0 30-32 56-32s30 32 56 32"/></g><g stroke="currentColor" stroke-width="1.2" opacity=".6"><path d="M18 8v24M38 14v12M60 20v0M82 14v12M102 8v24"/></g></svg>
+        <h3>Genetics</h3><p>A DNA test sits alongside your bloods in the Essentials baseline, so your plan starts from your own biology.</p></article>
+      <article class="card rv"><span class="num">03</span>
+        <svg viewBox="0 0 120 40" class="viz"><path d="M2 28c10-4 14-22 24-22s10 24 22 24 12-20 24-20 12 18 22 18 14-4 24-8" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        <h3>Metabolic health</h3><p>HbA1c, ApoB and the other key markers in your panel — tracked from your first blood test through follow-up testing.</p></article>
+      <article class="card rv"><span class="num">04</span>
+        <svg viewBox="0 0 120 40" class="viz"><path d="M20 36a40 40 0 0 1 80 0" fill="none" stroke="currentColor" stroke-width="2" opacity=".35"/><path d="M20 36a40 40 0 0 1 56-34" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="76" cy="2" r="3" fill="currentColor"/></svg>
+        <h3>Biological age</h3><p>85%+ of members see a measurable reduction in biological age and improvement across key biomarkers.</p></article>
+      <article class="card rv"><span class="num">05</span>
+        <svg viewBox="0 0 120 40" class="viz"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="60" cy="20" r="6"/><circle cx="60" cy="20" r="13" opacity=".6"/><circle cx="60" cy="20" r="20" opacity=".3"/></g></svg>
+        <h3>Energy &amp; sleep</h3><p>Late-day energy stops crashing. Sleep deepens. Focus sharpens. Mood stabilises. The first signals members notice within weeks.</p></article>
+      <article class="card rv"><span class="num">06</span>
+        <svg viewBox="0 0 120 40" class="viz"><path d="M4 34L24 22l16 6 22-20 18 14 18-8 18 10" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        <h3>Doctor &amp; coach</h3><p>Doctor consultations and a dedicated health coach turn your results into a plan you can follow, with app-based tracking.</p></article>
+    
+</div>
+  </div>
+</section>
+
+<!-- 04 SCIENCE -->
+<section class="sec" id="science" data-title="Science">
+  <div class="wrap">
+    <p class="eyebrow mono">04 / THE SCIENCE &amp; TECHNOLOGY</p>
+    <h2 class="h1" data-split>Your numbers.<br>Measurably better.</h2>
+    <p class="body rv narrow">Essentials is powered by Project Serotonin, a precision health engine. Comprehensive diagnostics establish your baseline, then follow-up testing shows what has moved.</p>
+
+    <div class="lab">
+      <div class="lab-card lab-engine rv">
+        <div class="lab-h mono"><span>PROJECT SEROTONIN</span><span class="live">● PRECISION HEALTH ENGINE</span></div>
+        <div class="eng-stats">
+          <div><b><span data-count="42743" data-sep="1">0</span></b><span class="mono">Clinical studies stratified</span></div>
+          <div><b><span data-count="1056" data-sep="1">0</span></b><span class="mono">Ingredients analysed for safety and efficacy</span></div>
+          <div><b><span data-count="9">0</span>+</b><span class="mono">Years of research and development</span></div>
+        </div>
+      </div>
+
+      <div class="lab-card lab-panel rv">
+        <div class="lab-h mono"><span>BIOMARKER PANEL</span><span>BLOOD + DNA</span></div>
+        <ul class="panel-list">
+          <li><i></i>Vitamin D</li><li><i></i>Vitamin B12</li><li><i></i>Magnesium</li><li><i></i>HbA1c</li><li><i></i>ApoB</li><li class="dna"><i></i>Genetics test</li>
+        </ul>
+        <p class="note mono">Follow-up blood tests at month 6 and month 12 (₹5,000 extra).</p>
+      </div>
+
+      <div class="lab-card lab-rings rv">
+        <div class="lab-h mono"><span>MEMBERS WHO IMPROVED</span><span>KEY BIOMARKERS</span></div>
+        <div class="rings">
+          <div class="rg" data-v="92"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="34"/><circle class="f" cx="40" cy="40" r="34"/></svg><b><span data-count="92">0</span>%</b><em class="mono">Vitamin B12</em></div>
+          <div class="rg" data-v="96"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="34"/><circle class="f" cx="40" cy="40" r="34"/></svg><b><span data-count="96">0</span>%</b><em class="mono">Magnesium</em></div>
+          <div class="rg" data-v="85"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="34"/><circle class="f" cx="40" cy="40" r="34"/></svg><b><span data-count="85">0</span>%</b><em class="mono">Biological age</em></div>
+          <div class="rg" data-v="95"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="34"/><circle class="f" cx="40" cy="40" r="34"/></svg><b><span data-count="95">0</span>%</b><em class="mono">HbA1c</em></div>
+        </div>
+      </div>
+
+      <div class="lab-card lab-big rv">
+        <span class="mono">ESSENTIALS MEMBERS</span>
+        <b><span data-count="85">0</span>%+</b>
+        <p>see a measurable reduction in biological age and improvement across key biomarkers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 ASSESSMENT -->
+<section class="sec" id="assessment" data-title="Assessment">
+  <div class="wrap">
+    <p class="eyebrow mono">05 / TESTING &amp; ASSESSMENT</p>
+    <h2 class="h1" data-split>Measure first.<br>Then improve.</h2>
+    <p class="body rv narrow">Humanedge is a 6 or 12 month precision longevity programme with comprehensive diagnostics, doctor consultations, dedicated health coaching and app-based tracking. All testing and expert sessions happen from the comfort of your home.</p>
+
+    <h3 class="sub mono rv">YOUR YEAR WITH HUMANEDGE</h3>
+    <ol class="phases">
+      <li class="rv"><span class="mono">WEEKS 1–3</span><b>Baseline</b><em class="mono">Blood + DNA tests</em></li>
+      <li class="rv"><span class="mono">WEEKS 3–4</span><b>Clinical Plan</b><em class="mono">Doctor-led</em></li>
+      <li class="rv"><span class="mono">MONTHS 2–5</span><b>Execution</b><em class="mono">Coach-supported</em></li>
+      <li class="rv"><span class="mono">MONTHS 5–6</span><b>Refinement</b><em class="mono">Doctor review + follow-up tests</em></li>
+      <li class="rv"><span class="mono">MONTHS 6–12</span><b>Risk Reduction</b><em class="mono">Advanced protocol</em></li>
+    </ol>
+    <div class="chips rv">
+      <span>First blood test</span><span>Genetics test</span><span>Doctor consultations</span><span>Health coach support</span><span>App access</span><span>Supplements, if recommended (additional)</span>
+    </div>
+
+    <h3 class="sub mono rv" id="pricing">CHOOSE YOUR PROGRAMME</h3>
+    <p class="body rv" style="margin-top:0">Both programmes begin with the same diagnostic foundation. The 12-month programme goes further, activating an advanced disease-risk protocol in Phase 2 to address deeper risks.</p>
+    <div class="seg rv" role="group" aria-label="Show price as"><button type="button" class="on" data-mode="total" aria-pressed="true">Total price</button><button type="button" data-mode="month" aria-pressed="false">Per month</button></div>
+    <div class="plans plans-2" id="plans">
+      <article class="plan rv">
+        <p class="mono">6-MONTH PROGRAMME</p>
+        <h4 data-total="₹35,850" data-month="₹5,975">₹35,850</h4><span class="mono" data-total="₹5,975 per month" data-month="per month · ₹35,850 total">₹5,975 per month</span>
+        <ul><li>First blood test</li><li>Genetics test</li><li>Doctor consultations</li><li>Health coach support</li><li>App access</li><li class="x">Month 6 blood test · ₹5,000 extra</li></ul>
+        <p class="best">Best for getting started with structure and measurable momentum.</p>
+        <a class="btn btn-ghost" href="https://humanedge.co/essentials/enroll?plan=3">Buy now <i>→</i></a>
+      </article>
+      <article class="plan plan-hl rv">
+        <p class="mono">12-MONTH PROGRAMME <em class="plan-tag">Advanced protocol</em></p>
+        <h4 data-total="₹56,850" data-month="₹4,738">₹56,850</h4><span class="mono" data-total="₹4,738 per month" data-month="per month · ₹56,850 total">₹4,738 per month</span>
+        <ul><li>First blood test</li><li>Genetics test</li><li>Doctor consultations</li><li>Health coach support</li><li>App access</li><li class="x">Month 6 &amp; 12 blood tests · ₹5,000 extra each</li></ul>
+        <p class="best">Best for deeper risk reduction and longer behavioural support.</p>
+        <a class="btn" href="https://humanedge.co/essentials/enroll?plan=4">Buy now <i>→</i></a>
+      </article>
+    </div>
+    <p class="note mono rv">Seamless &amp; secure monthly autopay via UPI. All payment options, including credit card EMIs.</p>
+  </div>
+</section>
+
+<!-- 06 APPROACH -->
+<section class="sec" id="approach" data-title="Approach">
+  <div class="wrap">
+    <p class="eyebrow mono">06 / THE HUMANEDGE APPROACH</p>
+    <h2 class="h1" data-split>Ageing is inevitable.<br>Decline is optional.</h2>
+
+    <div class="pillars">
+      <div class="pillar rv"><span class="mono">DIAGNOSE</span><b>Blood + DNA</b><p>Comprehensive diagnostics set your baseline, from the comfort of your home.</p></div>
+      <div class="pillar rv"><span class="mono">PLAN</span><b>Doctor-led</b><p>Doctor consultations turn your results into a clinical plan built around your biology.</p></div>
+      <div class="pillar rv"><span class="mono">IMPROVE</span><b>Coached</b><p>A dedicated health coach and app-based tracking keep you moving, month after month.</p></div>
+    </div>
+
+    
+<div class="founder rv">
+      <div>
+        <span class="mono">FOUNDER</span>
+        <h3>Dr. Marcus Ranney</h3>
+        <p>Founder, Humanedge. India's leading longevity physician. Volunteer Reserve, British Royal Air Force · trained at NASA's Kennedy Space Center.</p>
+      </div>
+      <div class="founder-r">
+        <b><span data-count="10000" data-sep="1">0</span>+</b><span class="mono">Lives impacted</span>
+        <p class="mono">Trusted by Netflix, GSK, KPMG, EY and other leading organisations.</p>
+      </div>
+    </div>
+<div class="faq">
+  <h3 class="sub mono rv">QUESTIONS, ANSWERED</h3>
+  <div class="faq-list rv">
+    <details open><summary>What is Humanedge Essentials?</summary><p>A 6 or 12 month precision longevity programme with comprehensive diagnostics, doctor consultations, dedicated health coaching and app-based tracking.</p></details>
+    <details><summary>Do I need to visit a clinic?</summary><p>No. All testing and expert sessions happen from the comfort of your home.</p></details>
+    <details><summary>Which tests are included?</summary><p>A first blood test covering Vitamin D, B12, Magnesium, HbA1c and ApoB, plus a genetics test. Follow-up blood tests at month 6, and month 12 on the 12-month programme, are ₹5,000 extra each.</p></details>
+    <details><summary>What is the difference between 6 and 12 months?</summary><p>Both begin with the same diagnostic foundation. The 12-month programme goes further, activating an advanced disease-risk protocol in Phase 2 to address deeper risks, with longer behavioural support.</p></details>
+    <details><summary>Are supplements included?</summary><p>Supplements, if recommended, are additional.</p></details>
+    <details><summary>How do I pay?</summary><p>Seamless and secure monthly autopay via UPI. All payment options are accepted, including credit card EMIs.</p></details>
+  </div>
+</div>
+    
+  </div>
+</section>
+
+<!-- 07 CTA -->
+<section class="cta" id="cta" data-title="Begin">
+  <p class="eyebrow mono">07 / BEGIN</p>
+  <h2 class="cta-h" data-split>Ageing is inevitable.</h2>
+  <h2 class="cta-h acid" data-split>Decline is optional.</h2>
+  <p class="lead rv">Your biology. Measured. Understood. Improved.</p>
+  <div class="cta-row rv c">
+    <a class="btn" href="#pricing" data-go>Reserve your spot <i>→</i></a>
+    <a class="btn btn-ghost" href="https://api.whatsapp.com/send/?phone=918657955635&text=Hello%2C+I+am+interested+in+Humanedge+Essentials.&type=phone_number&app_absent=0" target="_blank" rel="noopener">Chat with us <i>→</i></a>
+  </div>
+  <p class="mono rv" style="margin-top:28px"><a class="ul" href="https://api.whatsapp.com/send/?phone=918657955635&text=Hello%2C+I+am+interested+in+Humanedge+Essentials.&type=phone_number&app_absent=0" target="_blank" rel="noopener">Chat with us on WhatsApp</a> &nbsp;·&nbsp; <a class="ul" href="mailto:care@humanedge.co">care@humanedge.co</a></p>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <a class="logo" href="#hero" data-go><img class="logo-img" src="img/humanedge-logo.png" alt="Humanedge" width="166" height="48"></a>
+    <div class="foot-cols mono">
+      <div><em>EXPLORE</em><a href="#system" data-go>System</a><a href="#dimensions" data-go>Dimensions</a><a href="#science" data-go>Science</a><a href="#assessment" data-go>Assessment</a><a href="#pricing" data-go>Programmes</a></div>
+      <div><em>CONNECT</em><a href="https://www.instagram.com/humanedge.co_?igsh=MWdmbDVzd3V6MnJsYg==" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/company/humanedge-longevity/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:care@humanedge.co">care@humanedge.co</a></div>
+      <div><em>LEGAL</em><a href="https://humanedge.co/privacy-policy">Privacy Policy</a><a href="https://humanedge.co/terms-of-use">Terms of Service</a><a href="https://humanedge.co/cookie-policy">Cookie Policy</a></div>
+    </div>
+  </div>
+  <div class="copy mono">
+    <span>© 2026 HUMANEDGE. ALL RIGHTS RESERVED.</span>
+    <span>CONCEPT REDESIGN · UNOFFICIAL · BASED ON HUMANEDGE.CO/ESSENTIALS</span>
+    <a href="#hero" data-go>BACK TO TOP ↑</a>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="main.js?v=33"></script>
+</body>
+</html>
